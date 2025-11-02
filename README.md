@@ -1,2 +1,3 @@
 # ScratchCard
  
+ScratchCard is a SwiftUI iOS app implementing Clean Architecture with MVVM that simulates a scratch card system where users can reveal activation codes and validate them through an API. The app demonstrates enterprise-grade architecture with comprehensive dependency injection, protocol-oriented design, and testable business logic through isolated layers (Domain, Data, Presentation).
